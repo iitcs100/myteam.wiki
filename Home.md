@@ -1,0 +1,1 @@
+Your wiki is in another castle: [CS100 Strong Start Wiki](https://github.com/iitcs100/iitcs100.github.io/wiki)
